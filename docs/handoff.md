@@ -9,6 +9,6 @@ Updated 2026-11-28.
 - Web: the Back gesture closes menus instead of leaving the app; new builds show "New version ready - tap to reload" (not during fights). The build number is on the title screen.
 
 ## Next
-1. **Deploy** (decision 0002): waits for Adam to authorize the Cloudflare connector in claude.ai. Then: Pages project, hostname hollow.adamkatav.com, Access app "Owner only", pages.dev behind Access, deploy `build/web`, test the install on the phone.
+1. **Deploy** (decision 0003): every push to `main` publishes to https://adamkatav.github.io/pocket-rpg/ through `.github/workflows/pages.yml`. Check the run with `gh run list`.
 2. Playtest feedback from Adam; balance from real play.
 3. Art pass with Gemini (docs/art-plan.md) when the game is final.

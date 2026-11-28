@@ -1,6 +1,6 @@
 # 0002: Hosting on Cloudflare Pages behind Zero Trust Access
 
-Status: accepted (Adam, 2026-11-28); not yet set up (waits for the Cloudflare connector)
+Status: superseded by 0003 (never set up)
 
 ## Need
 Adam plays the game on his phone as an installable PWA. Only he may reach it (the game is private).

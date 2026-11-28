@@ -1,6 +1,6 @@
 # pocket-rpg
 
-A small turn-based RPG for Adam's phone, built with **Godot 4.7** (GDScript) and played as a **PWA** from a static site on Cloudflare behind Zero Trust Access. Adam decides direction and content; Claude proposes options with trade-offs, writes the code and docs, and tests.
+A small turn-based RPG for Adam's phone, built with **Godot 4.7** (GDScript) and played as a **PWA** from GitHub Pages (decision 0003; every push to `main` deploys). Adam decides direction and content; Claude proposes options with trade-offs, writes the code and docs, and tests.
 
 ## Start here
 - `docs/goals.md` (goals and limits), `docs/plan.md` (planning steps), `docs/decisions/` (one record per technology decision), `docs/art-plan.md` (AI asset pipeline).

@@ -1,0 +1,68 @@
+# Test, export and publish the web build to GitHub Pages on every push to main (decision 0003).
+name: Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+env:
+  GODOT_VERSION: 4.7.2-stable
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # the build number is the commit count
+
+      - name: Install Godot and the export templates
+        run: |
+          base="https://github.com/godotengine/godot-builds/releases/download/$GODOT_VERSION"
+          cd "$RUNNER_TEMP"
+          curl -fsSLO "$base/Godot_v${GODOT_VERSION}_linux.x86_64.zip"
+          curl -fsSLO "$base/Godot_v${GODOT_VERSION}_export_templates.tpz"
+          curl -fsSLO "$base/SHA512-SUMS.txt"
+          grep -E " (Godot_v${GODOT_VERSION}_linux.x86_64.zip|Godot_v${GODOT_VERSION}_export_templates.tpz)$" SHA512-SUMS.txt | sha512sum -c -
+          unzip -q "Godot_v${GODOT_VERSION}_linux.x86_64.zip"
+          sudo install "Godot_v${GODOT_VERSION}_linux.x86_64" /usr/local/bin/godot
+          dir="$HOME/.local/share/godot/export_templates/${GODOT_VERSION/-/.}"
+          mkdir -p "$dir"
+          unzip -q "Godot_v${GODOT_VERSION}_export_templates.tpz"
+          mv templates/* "$dir/"
+          godot --version
+
+      - name: Lint
+        run: |
+          pip install --quiet gdtoolkit==4.5.0
+          tools/lint.sh
+
+      - name: Test
+        run: tools/test.sh
+
+      - name: Export
+        run: tools/export-web.sh
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/web
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
