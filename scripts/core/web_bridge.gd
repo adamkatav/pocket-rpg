@@ -11,7 +11,9 @@ if ('serviceWorker' in navigator) {
     if (!r) return;
     const watch = (w) => {
       if (!w) return;
-      const done = () => { if (w.state === 'installed' && navigator.serviceWorker.controller) window.hollowUpdate.ready = true; };
+      const done = () => {
+        if (w.state === 'installed' && navigator.serviceWorker.controller) window.hollowUpdate.ready = true;
+      };
       done();
       w.addEventListener('statechange', done);
     };
