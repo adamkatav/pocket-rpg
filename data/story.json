@@ -1,0 +1,18 @@
+{
+  "intro": ["Rain. Steel. A friend's voice saying your name - and then the knife.", "You wake on grey sand under a sky without stars. A single lantern burns at the edge of the world.", "\"You are in the Hollow,\" says the keeper of the shrine. \"Five gates stand between you and the living. Each is held by something that wants you to stay.\"", "\"Behind the last one waits the one who sent you here.\""],
+  "area_intro": {
+    "1": "The Ashen Shore. Boats rot in black water. The drowned still wait for a tide that never comes.",
+    "2": "Whispering Bamboo. Every stalk speaks with a voice you almost remember.",
+    "3": "The Temple of Bones. The monks here forgot their prayers, but not their anger.",
+    "4": "Mirror Keep. Every mirror shows your clan - and every reflection draws a blade.",
+    "5": "The Last Gate. A bridge over nothing. At its end, a figure you know."
+  },
+  "area_outro": {
+    "1": "The Captain sinks. Something pale rises from the wreck - a small lantern spirit. It follows you.",
+    "2": "The eyes close, one by one. The bamboo is silent for the first time in a hundred years.",
+    "3": "The Abbot's empty face turns toward the dawn you cannot see yet.",
+    "4": "Your reflection kneels. \"You were always the better of us,\" it says, and breaks.",
+    "5": "The Betrayer falls. The gate opens. Warm air, rain, the smell of pine. You breathe."
+  },
+  "ending": ["You wake in the mud of the mountain path, rain on your face, alive.", "The clan will learn the truth. But that is another night.", "THE END"]
+}

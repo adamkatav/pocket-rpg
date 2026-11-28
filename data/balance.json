@@ -1,0 +1,16 @@
+{
+  "start": {"level": 1, "str": 5, "agi": 5, "spi": 5, "gold": 30, "life_potions": 2, "ki_potions": 1,
+            "gear": {"weapon": "w1", "armour": "a1", "head": "", "charm": ""}},
+  "hp_base": 60, "hp_per_level": 8, "hp_per_str": 4,
+  "ki_base": 20, "ki_per_spi": 3,
+  "atk_base": 4, "atk_per_str": 2, "spirit_per_spi": 2,
+  "hit_base": 90, "hit_per_agi": 1, "hit_min": 60, "hit_max": 99,
+  "crit_base": 5, "crit_per_agi": 0.5, "crit_mult": 1.5,
+  "xp_factor": 20, "xp_exponent": 1.5,
+  "points_per_level": 3, "skill_points_per_level": 1, "max_level": 30,
+  "defeat_gold_loss": 0.2,
+  "potion_life_pct": 0.5, "potion_ki_pct": 0.5, "potion_max": 5,
+  "ally": {"unlock_after_area": 1, "upgrade_cost": [0, 120, 400, 900],
+           "hp": [0, 60, 110, 180], "atk": [0, 10, 18, 30], "heal_pct": [0, 0.15, 0.2, 0.25]},
+  "sell_factor": 0.5
+}

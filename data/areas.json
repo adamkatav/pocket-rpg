@@ -1,0 +1,12 @@
+[
+  {"id": 1, "name": "Ashen Shore", "tier": 1, "color": "#26323a",
+   "stages": [["bandit"], ["crab", "gull"], ["bandit", "crab"], ["gull", "gull", "bandit"], ["bandit", "bandit", "crab"], ["captain"]]},
+  {"id": 2, "name": "Whispering Bamboo", "tier": 2, "color": "#1f2e24",
+   "stages": [["lantern", "lantern"], ["fox"], ["tengu", "lantern"], ["fox", "fox"], ["tengu", "fox", "lantern"], ["mother"]]},
+  {"id": 3, "name": "Temple of Bones", "tier": 3, "color": "#2e2a24",
+   "stages": [["monk"], ["archer", "hound"], ["monk", "archer"], ["hound", "hound", "archer"], ["monk", "monk", "archer"], ["abbot"]]},
+  {"id": 4, "name": "Mirror Keep", "tier": 4, "color": "#20242e",
+   "stages": [["shadow"], ["twin", "shadow"], ["warden", "twin"], ["shadow", "shadow", "twin"], ["warden", "twin", "shadow"], ["reflection"]]},
+  {"id": 5, "name": "The Last Gate", "tier": 5, "color": "#2a1416",
+   "stages": [["elite"], ["banner", "banner"], ["oni", "elite"], ["elite", "banner", "elite"], ["oni", "banner", "elite"], ["betrayer"]]}
+]

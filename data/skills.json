@@ -1,0 +1,14 @@
+[
+  {"id": "cleave", "branch": "Blade", "name": "Cleave", "level": 1, "ki": [6, 7, 8], "kind": "damage", "mult": [1.6, 1.9, 2.2], "text": "A heavy strike."},
+  {"id": "sunder", "branch": "Blade", "name": "Sunder", "level": 3, "ki": [8, 9, 10], "kind": "damage", "mult": [1.2, 1.3, 1.4], "def_down": [0.3, 0.4, 0.5], "turns": 3, "text": "Breaks armour for 3 turns."},
+  {"id": "flurry", "branch": "Blade", "name": "Flurry", "level": 6, "ki": [12, 13, 14], "kind": "damage", "mult": [0.7, 0.8, 0.9], "hits": 3, "text": "Three quick cuts."},
+  {"id": "bloodletter", "branch": "Blade", "name": "Bloodletter", "level": 10, "ki": [16, 17, 18], "kind": "damage", "mult": [1.4, 1.6, 1.8], "bleed": [0.25, 0.35, 0.45], "turns": 3, "text": "Deals damage over 3 turns."},
+  {"id": "veil", "branch": "Shadow", "name": "Veil", "level": 1, "ki": [5, 5, 5], "kind": "buff", "dodge": [25, 35, 45], "turns": 2, "text": "Harder to hit for 2 turns."},
+  {"id": "venom", "branch": "Shadow", "name": "Venom", "level": 3, "ki": [7, 8, 9], "kind": "damage", "mult": [0.8, 0.9, 1.0], "poison": [0.3, 0.4, 0.5], "turns": 4, "text": "Poisons for 4 turns."},
+  {"id": "focus", "branch": "Shadow", "name": "Killing Focus", "level": 6, "ki": [9, 9, 9], "kind": "buff", "crit": [30, 45, 60], "turns": 3, "text": "Higher critical chance for 3 turns."},
+  {"id": "storm", "branch": "Shadow", "name": "Shuriken Storm", "level": 10, "ki": [15, 16, 17], "kind": "damage", "mult": [0.9, 1.05, 1.2], "all": true, "text": "Hits all enemies."},
+  {"id": "mend", "branch": "Spirit", "name": "Mend", "level": 1, "ki": [8, 9, 10], "kind": "heal", "pct": [0.3, 0.4, 0.5], "text": "Heals Ren."},
+  {"id": "breath", "branch": "Spirit", "name": "Still Breath", "level": 3, "ki": [0, 0, 0], "kind": "ki", "pct": [0.25, 0.35, 0.45], "text": "Recovers Ki (uses the turn)."},
+  {"id": "flame", "branch": "Spirit", "name": "Spirit Flame", "level": 6, "ki": [12, 13, 14], "kind": "spirit", "mult": [2.0, 2.4, 2.8], "text": "Spirit damage that ignores armour."},
+  {"id": "bond", "branch": "Spirit", "name": "Lantern Bond", "level": 10, "ki": [0, 0, 0], "kind": "passive", "ally_power": [0.3, 0.6, 0.9], "text": "Passive: the spirit ally hits harder."}
+]

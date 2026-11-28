@@ -1,0 +1,275 @@
+{
+ "bandit": {
+  "name": "Drowned Bandit",
+  "hp": 34,
+  "atk": 11,
+  "def": 2,
+  "agi": 3,
+  "xp": 7,
+  "gold": 6,
+  "color": "#4a6b6f",
+  "shape": "tall"
+ },
+ "crab": {
+  "name": "Wreck Crab",
+  "hp": 24,
+  "atk": 9,
+  "def": 6,
+  "agi": 2,
+  "xp": 6,
+  "gold": 4,
+  "color": "#7a4a3a",
+  "shape": "wide"
+ },
+ "gull": {
+  "name": "Carrion Gull",
+  "hp": 18,
+  "atk": 10,
+  "def": 0,
+  "agi": 9,
+  "xp": 6,
+  "gold": 3,
+  "color": "#8c8a80",
+  "shape": "small"
+ },
+ "captain": {
+  "name": "The Tide Captain",
+  "hp": 190,
+  "atk": 16,
+  "def": 6,
+  "agi": 5,
+  "xp": 60,
+  "gold": 80,
+  "color": "#2f5560",
+  "shape": "boss",
+  "moves": [
+   {
+    "name": "Undertow",
+    "mult": 1.7,
+    "every": 3
+   }
+  ],
+  "drop": "u1"
+ },
+ "lantern": {
+  "name": "Lantern Ghost",
+  "hp": 46,
+  "atk": 17,
+  "def": 4,
+  "agi": 8,
+  "xp": 18,
+  "gold": 9,
+  "color": "#b0782a",
+  "shape": "small"
+ },
+ "fox": {
+  "name": "Fox Shade",
+  "hp": 58,
+  "atk": 19,
+  "def": 5,
+  "agi": 13,
+  "xp": 21,
+  "gold": 11,
+  "color": "#9a4d2a",
+  "shape": "wide"
+ },
+ "tengu": {
+  "name": "Crow Tengu",
+  "hp": 70,
+  "atk": 21,
+  "def": 8,
+  "agi": 10,
+  "xp": 25,
+  "gold": 13,
+  "color": "#2b2b3a",
+  "shape": "tall"
+ },
+ "mother": {
+  "name": "The Many-Eyed Mother",
+  "hp": 420,
+  "atk": 25,
+  "def": 10,
+  "agi": 9,
+  "xp": 196,
+  "gold": 180,
+  "color": "#5b2b4a",
+  "shape": "boss",
+  "moves": [
+   {
+    "name": "Gaze of Many",
+    "mult": 1.4,
+    "all": true,
+    "poison": 6,
+    "every": 3
+   }
+  ],
+  "drop": "u2"
+ },
+ "monk": {
+  "name": "Hollow Monk",
+  "hp": 68,
+  "atk": 21,
+  "def": 12,
+  "agi": 9,
+  "xp": 31,
+  "gold": 17,
+  "color": "#6b6355",
+  "shape": "tall"
+ },
+ "archer": {
+  "name": "Bone Archer",
+  "hp": 54,
+  "atk": 24,
+  "def": 8,
+  "agi": 15,
+  "xp": 30,
+  "gold": 16,
+  "color": "#c9c2ad",
+  "shape": "tall"
+ },
+ "hound": {
+  "name": "Grave Hound",
+  "hp": 61,
+  "atk": 23,
+  "def": 10,
+  "agi": 18,
+  "xp": 32,
+  "gold": 15,
+  "color": "#3d3a36",
+  "shape": "wide"
+ },
+ "abbot": {
+  "name": "The Abbot Without a Face",
+  "hp": 590,
+  "atk": 28,
+  "def": 16,
+  "agi": 12,
+  "xp": 360,
+  "gold": 400,
+  "color": "#e3dccb",
+  "shape": "boss",
+  "moves": [
+   {
+    "name": "Silent Sutra",
+    "mult": 2.0,
+    "every": 3
+   },
+   {
+    "name": "Mend Bones",
+    "heal_pct": 0.12,
+    "every": 4
+   }
+  ],
+  "drop": "u3"
+ },
+ "shadow": {
+  "name": "Clan Shadow",
+  "hp": 78,
+  "atk": 26,
+  "def": 16,
+  "agi": 20,
+  "xp": 46,
+  "gold": 26,
+  "color": "#1c1c28",
+  "shape": "tall"
+ },
+ "twin": {
+  "name": "Twin Blade Shade",
+  "hp": 67,
+  "atk": 28,
+  "def": 12,
+  "agi": 24,
+  "xp": 48,
+  "gold": 27,
+  "color": "#33223a",
+  "shape": "tall"
+ },
+ "warden": {
+  "name": "Mirror Warden",
+  "hp": 106,
+  "atk": 24,
+  "def": 24,
+  "agi": 12,
+  "xp": 53,
+  "gold": 30,
+  "color": "#6f7f8f",
+  "shape": "wide"
+ },
+ "reflection": {
+  "name": "Ren's Reflection",
+  "hp": 728,
+  "atk": 33,
+  "def": 22,
+  "agi": 24,
+  "xp": 660,
+  "gold": 700,
+  "color": "#283a5a",
+  "shape": "boss",
+  "moves": [
+   {
+    "name": "Mirrored Strike",
+    "mult": 1.8,
+    "every": 2
+   }
+  ],
+  "drop": "u4"
+ },
+ "elite": {
+  "name": "Fallen Elite",
+  "hp": 118,
+  "atk": 35,
+  "def": 24,
+  "agi": 20,
+  "xp": 70,
+  "gold": 40,
+  "color": "#5a1f1f",
+  "shape": "tall"
+ },
+ "banner": {
+  "name": "Banner Wraith",
+  "hp": 95,
+  "atk": 32,
+  "def": 18,
+  "agi": 26,
+  "xp": 68,
+  "gold": 38,
+  "color": "#8a2a2a",
+  "shape": "small"
+ },
+ "oni": {
+  "name": "Iron Oni",
+  "hp": 168,
+  "atk": 38,
+  "def": 32,
+  "agi": 10,
+  "xp": 80,
+  "gold": 46,
+  "color": "#3a2a1f",
+  "shape": "wide"
+ },
+ "betrayer": {
+  "name": "The Betrayer",
+  "hp": 1232,
+  "atk": 42,
+  "def": 30,
+  "agi": 26,
+  "xp": 1000,
+  "gold": 0,
+  "color": "#7a0f1a",
+  "shape": "boss",
+  "moves": [
+   {
+    "name": "Oathbreaker",
+    "mult": 2.2,
+    "every": 3
+   },
+   {
+    "name": "Black Rain",
+    "mult": 1.2,
+    "all": true,
+    "bleed": 14,
+    "every": 4
+   }
+  ]
+ }
+}
