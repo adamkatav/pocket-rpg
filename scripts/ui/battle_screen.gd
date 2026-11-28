@@ -17,6 +17,7 @@ var commands: VBoxContainer
 
 
 func build() -> void:
+	allow_update_notice = false
 	var area := GameData.area(area_id)
 	battle = Battle.new()
 	battle.setup(gs(), area["stages"][stage])

@@ -31,6 +31,9 @@ for (const s of JSON.parse(process.argv[2] || '[]')) {
   if (s.tap) { await page.touchscreen.tap(s.tap[0] * scale, s.tap[1] * scale); await page.waitForTimeout(s.after ?? 700); }
   if (s.wait) await page.waitForTimeout(s.wait);
   if (s.key) { await page.keyboard.press(s.key); await page.waitForTimeout(500); }
+  if (s.back) { await page.goBack().catch(() => {}); await page.waitForTimeout(800); }
+  if (s.eval) { console.log('EVAL', JSON.stringify(await page.evaluate(s.eval))); }
+  if (s.reload) { await page.reload(); await page.waitForTimeout(6000); }
   if (s.shot) await page.screenshot({ path: `${shots}${s.shot}.png` });
 }
 console.log(logs.filter(l => !l.startsWith('[warning] [.WebGL')).join('\n'));

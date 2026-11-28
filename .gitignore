@@ -2,3 +2,4 @@
 build/
 tools/node_modules/
 *.tmp
+data/version.json

@@ -16,4 +16,10 @@ func build() -> void:
 		)
 	else:
 		button("Begin", main.new_game)
-	label("placeholder art - working title", 11, UiTheme.DIM).horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	var v: Variant = (
+		GameData.get_json("version") if FileAccess.file_exists("res://data/version.json") else {}
+	)
+	var build := (
+		"build %d" % int(v.get("build", 0)) if v is Dictionary and v.has("build") else "dev build"
+	)
+	label("placeholder art - %s" % build, 11, UiTheme.DIM).horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER

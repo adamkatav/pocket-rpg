@@ -3,6 +3,8 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 rm -rf build/web && mkdir -p build/web
+# build number shown on the title screen
+printf '{"build": %s, "commit": "%s"}\n' "$(git rev-list --count HEAD)" "$(git rev-parse --short HEAD)" > data/version.json
 godot --headless --path . --import >/dev/null 2>&1 || true
 godot --headless --path . --export-release "Web" build/web/index.html
 # Browsers fetch the manifest without cookies unless told otherwise; behind Access that fetch would be

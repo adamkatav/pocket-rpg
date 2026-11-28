@@ -29,3 +29,9 @@ func build() -> void:
 	)
 	spirit.disabled = g.ally_rank == 0
 	spacer()
+
+
+func back() -> bool:
+	if not super.back():
+		main.show_title()
+	return true

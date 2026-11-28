@@ -3,6 +3,7 @@ extends Control
 ## Base for all screens: background, padded column, helpers, confirm dialog.
 
 var main: Node
+var allow_update_notice := true  # off during fights: a reload would lose the fight
 var root: VBoxContainer
 var _overlay: Control
 
@@ -25,6 +26,20 @@ func setup(owner_main: Node) -> void:
 	root = VBoxContainer.new()
 	margin.add_child(root)
 	build()
+
+
+## A new version was deployed: offer a reload (keeps the save; it is on disk).
+func show_update_notice() -> void:
+	if has_node("UpdateNotice") or not allow_update_notice:
+		return
+	var b := Button.new()
+	b.name = "UpdateNotice"
+	b.text = "New version ready - tap to reload"
+	b.add_theme_stylebox_override("normal", UiTheme.box(Color("2a3a2c"), UiTheme.GOOD))
+	b.set_anchors_preset(Control.PRESET_BOTTOM_WIDE)
+	b.offset_top = -44
+	b.pressed.connect(WebBridge.switch_to_update)
+	add_child(b)
 
 
 func build() -> void:

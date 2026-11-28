@@ -17,7 +17,23 @@ var current: Screen
 func _ready() -> void:
 	theme = UiTheme.build()
 	print("pocket-rpg ready, viewport %s" % get_viewport_rect().size)
+	WebBridge.hook_back(
+		func() -> void:
+			if current:
+				current.back()
+	)
+	WebBridge.watch_updates()
+	var t := Timer.new()
+	t.wait_time = 3.0
+	t.autostart = true
+	t.timeout.connect(_check_update)
+	add_child(t)
 	show_title()
+
+
+func _check_update() -> void:
+	if current and WebBridge.update_ready():
+		current.show_update_notice()
 
 
 func _unhandled_input(event: InputEvent) -> void:
