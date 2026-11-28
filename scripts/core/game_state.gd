@@ -36,6 +36,7 @@ static func new_game() -> GameState:
 	gs.gold = int(s["gold"])
 	gs.life_potions = int(s["life_potions"])
 	gs.ki_potions = int(s["ki_potions"])
+	gs.skill_points = int(s.get("skill_points", 0))
 	for slot in SLOTS:
 		gs.gear[slot] = String(s["gear"][slot])
 	gs.rest()

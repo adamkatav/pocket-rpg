@@ -16,12 +16,15 @@ func test_level_up_gives_points() -> void:
 	var gs := GameState.new_game()
 	var gained := gs.add_xp(gs.xp_needed())
 	runner.check(gained == 1 and gs.level == 2, "one level from exact xp")
-	runner.check(gs.stat_points == 3 and gs.skill_points == 1, "points per level")
+	runner.check(
+		gs.stat_points == 3 and gs.skill_points == 2, "points per level (plus 1 at the start)"
+	)
 
 
 func test_skill_needs_level_points_and_previous() -> void:
 	var gs := GameState.new_game()
-	runner.check(not gs.can_learn("cleave"), "no skill points yet")
+	gs.skill_points = 0
+	runner.check(not gs.can_learn("cleave"), "no skill points")
 	gs.skill_points = 5
 	runner.check(gs.learn("cleave"), "learn cleave at level 1")
 	runner.check(not gs.can_learn("sunder"), "sunder needs level 3")
